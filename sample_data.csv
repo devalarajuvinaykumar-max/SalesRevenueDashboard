@@ -1,0 +1,25 @@
+Date,Product,Region,Units Sold,Unit Price,Revenue,COGS
+2025-01-15,Cloud AI Suite,North America,12,150,1800.0,920.5
+2025-01-18,ML Edge Appliance,Europe,3,450,1350.0,710.2
+2025-02-02,Data Pipeline API,Asia-Pacific,25,80,2000.0,1050.0
+2025-02-14,DevOps Automator,Latin America,8,200,1600.0,780.0
+2025-03-03,Cloud AI Suite,Europe,15,150,2250.0,1100.4
+2025-03-22,ML Edge Appliance,North America,5,450,2250.0,1200.0
+2025-04-11,Data Pipeline API,Latin America,30,80,2400.0,1310.6
+2025-04-29,DevOps Automator,Asia-Pacific,14,200,2800.0,1420.0
+2025-05-05,Cloud AI Suite,Asia-Pacific,9,150,1350.0,650.25
+2025-05-19,ML Edge Appliance,Latin America,2,450,900.0,490.1
+2025-06-12,Data Pipeline API,North America,40,80,3200.0,1550.0
+2025-06-25,DevOps Automator,Europe,11,200,2200.0,1080.3
+2025-07-04,Cloud AI Suite,Latin America,7,150,1050.0,510.0
+2025-07-29,ML Edge Appliance,Asia-Pacific,6,450,2700.0,1340.8
+2025-08-14,Data Pipeline API,Europe,22,80,1760.0,890.4
+2025-08-30,DevOps Automator,North America,18,200,3600.0,1750.0
+2025-09-09,Cloud AI Suite,North America,20,150,3000.0,1450.2
+2025-09-23,ML Edge Appliance,Europe,4,450,1800.0,950.0
+2025-10-05,Data Pipeline API,Asia-Pacific,35,80,2800.0,1400.1
+2025-10-18,DevOps Automator,Latin America,10,200,2000.0,990.5
+2025-11-12,Cloud AI Suite,Europe,18,150,2700.0,1320.0
+2025-11-27,ML Edge Appliance,North America,8,450,3600.0,1850.3
+2025-12-05,Data Pipeline API,Latin America,28,80,2240.0,1120.0
+2025-12-20,DevOps Automator,Asia-Pacific,16,200,3200.0,1580.4
